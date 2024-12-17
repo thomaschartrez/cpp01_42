@@ -6,7 +6,7 @@
 /*   By: tchartre <tchartre@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2024/11/29 00:33:51 by tchartre          #+#    #+#             */
-/*   Updated: 2024/11/29 01:49:05 by tchartre         ###   ########.fr       */
+/*   Updated: 2024/12/16 23:35:32 by tchartre         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -24,11 +24,9 @@ class Zombie{
 		Zombie*	 zombieHorde( int N, std::string name);
 		
 	private:
-		std::string name;
-		void	announce();
-		void	set_name(std::string name);
-
-
+		std::string _name;
+		void	_announce();
+		void	_setName(std::string name);
 };
 
 #endif

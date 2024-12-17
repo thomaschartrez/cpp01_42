@@ -6,7 +6,7 @@
 /*   By: tchartre <tchartre@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2024/11/29 03:25:19 by tchartre          #+#    #+#             */
-/*   Updated: 2024/11/29 05:13:36 by tchartre         ###   ########.fr       */
+/*   Updated: 2024/12/16 23:27:27 by tchartre         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -23,8 +23,8 @@ class	HumanB{
 		void	setWeapon(Weapon &weapon);
 
 	private :
-		std::string	name;
-		Weapon	*weapon;
+		std::string	_name;
+		Weapon	*_weapon;
 };
 
 #endif

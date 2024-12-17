@@ -5,8 +5,8 @@
 /*                                                    +:+ +:+         +:+     */
 /*   By: tchartre <tchartre@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2024/11/28 01:33:11 by tchartre          #+#    #+#             */
-/*   Updated: 2024/11/29 00:33:46 by tchartre         ###   ########.fr       */
+/*   Created: 2024/12/09 15:01:31 by tchartre          #+#    #+#             */
+/*   Updated: 2024/12/16 23:34:50 by tchartre         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -25,8 +25,8 @@ class Zombie{
 		void	randomChump(std::string name);
 
 	private:
-		std::string name;
-		void	announce();
-};
+		std::string _name;
+		void	_announce();
+} ;
 
 #endif

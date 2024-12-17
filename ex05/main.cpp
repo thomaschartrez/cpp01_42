@@ -1,19 +1,21 @@
 /* ************************************************************************** */
 /*                                                                            */
 /*                                                        :::      ::::::::   */
-/*   randomChump.cpp                                    :+:      :+:    :+:   */
+/*   main.cpp                                           :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
 /*   By: tchartre <tchartre@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2024/11/28 02:01:36 by tchartre          #+#    #+#             */
-/*   Updated: 2024/11/28 02:10:53 by tchartre         ###   ########.fr       */
+/*   Created: 2024/12/13 03:55:02 by tchartre          #+#    #+#             */
+/*   Updated: 2024/12/13 04:09:21 by tchartre         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "Zombie.hpp"
+#include "Harl.hpp"
 
-void	Zombie::randomChump(std::string name){
-    Zombie  z(name);
-    
-    z.announce();
+int	main(int argc, char **argv){
+	Harl	h;
+
+	if (argc != 2)
+		return 0;
+	h.complain(argv[1]);
 }

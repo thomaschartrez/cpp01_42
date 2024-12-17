@@ -6,7 +6,7 @@
 /*   By: tchartre <tchartre@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2024/11/29 02:55:53 by tchartre          #+#    #+#             */
-/*   Updated: 2024/11/29 03:58:10 by tchartre         ###   ########.fr       */
+/*   Updated: 2024/12/16 23:51:41 by tchartre         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -24,7 +24,7 @@ class	Weapon{
 		void	setType(std::string type);
 	
 	private :
-		std::string	type;
+		std::string	_type;
 };
 
 #endif

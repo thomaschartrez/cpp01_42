@@ -5,8 +5,8 @@
 #                                                     +:+ +:+         +:+      #
 #    By: tchartre <tchartre@student.42.fr>          +#+  +:+       +#+         #
 #                                                 +#+#+#+#+#+   +#+            #
-#    Created: 2024/11/29 00:25:32 by tchartre          #+#    #+#              #
-#    Updated: 2024/11/29 02:25:50 by tchartre         ###   ########.fr        #
+#    Created: 2024/12/09 14:54:23 by tchartre          #+#    #+#              #
+#    Updated: 2024/12/13 06:03:18 by tchartre         ###   ########.fr        #
 #                                                                              #
 # **************************************************************************** #
 
@@ -19,12 +19,15 @@ CC = c++
 RM = rm -f
 CPPFLAGS = -Wall -Wextra -Werror -std=c++98 -pedantic
 
-NAME = zombie
+NAME = horde
 
 all: $(NAME)
 
 $(NAME): $(OBJ)
 	$(CC) $(CPPFLAGS) $(OBJ) -o $(NAME)
+
+%.o: %.cpp
+	$(CC) $(CPPFLAGS) -c -o $@ $<
 
 clean:
 	$(RM) $(OBJ)
